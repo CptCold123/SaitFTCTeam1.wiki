@@ -1,5 +1,6 @@
 Welcome to the SaitFTCTeam1 wiki!
 
+
 Phases:
 
 -predesign planning
@@ -9,6 +10,7 @@ Phases:
 -coding
 
 -assembling
+
 
 Current Phase:
 
